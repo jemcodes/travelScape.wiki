@@ -8,6 +8,7 @@ Travelscape, a Medium clone, is a website for users to share their travel storie
 
 ***
 
-c
-
-1. 
+### 1. Sign Up Page
+- Sign Up Portal
+- Login Portal
+- Demo Portal
