@@ -20,3 +20,13 @@
 | userId    | integer      | not null, foreign key |
 | createdAt | timestampz   | not null              |
 | updatedAt | timestampz   | not null              |
+
+### Comments
+| column    | data type    | details               |
+|-----------|--------------|-----------------------|
+| id        | integer      | not null, primary key |
+| content   | varchar(255) | not null              |
+| articleId | integer      | not null              |
+| userId    | integer      | not null              |
+| createdAt | timestampz   | not null              |
+| updatedAt | timestampz   | not null              |
