@@ -111,5 +111,13 @@
 
     i. While on any article of the site on the /articles/:id
 
-    1. I can unstick my stamp I have put. 
+    1. I can view number of stamps that and article has gotten.  
+    * So that I can see the appreciation from the Travelscape community.
+
+3. Deleting Stamps
+  * As a logged in user, I want to be able to remove my stamp by unsticking my stamp icon associated with the article anywhere that article appears.
+
+    i. While on /articles/:id
+
+    1. I can unstick my stamp I have put.
     * So that I can remove my stamp from the associated article. 
