@@ -39,3 +39,12 @@
 | followingId | integer    | not null              |
 | createdAt   | timestampz | not null              |
 | updatedAt   | timestampz | not null              |
+
+### Stamps
+| column    | data type  | details               |
+|-----------|------------|-----------------------|
+| id        | integer    | not null, primary key |
+| articleId | integer    | not null              |
+| userId    | integer    | not null              |
+| createdAt | timestampz | not null              |
+| updatedAt | timestampz | not null              |
