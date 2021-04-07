@@ -29,3 +29,12 @@ Travelscape, a Medium clone, is a website for users to share their travel storie
 - View other User's body of articles.
 - View other User's bio.
 - View other User's profile pic.
+
+### 6. Users can view any article.
+
+### 7. Bonuses
+- Tags/hashtags
+- Weather Geotag
+- Editing/ Re-publish Stories
+
+ 
