@@ -30,3 +30,12 @@
 | userId    | integer      | not null              |
 | createdAt | timestampz   | not null              |
 | updatedAt | timestampz   | not null              |
+
+### PenPals
+| column      | data type  | details               |
+|-------------|------------|-----------------------|
+| id          | integer    | not null, primary key |
+| followerId  | integer    | not null              |
+| followingId | integer    | not null              |
+| createdAt   | timestampz | not null              |
+| updatedAt   | timestampz | not null              |
