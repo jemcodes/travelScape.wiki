@@ -26,7 +26,7 @@
 |-----------|--------------|-----------------------|
 | id        | integer      | not null, primary key |
 | content   | varchar(255) | not null              |
-| articleId | integer      | not null              |
+| articleId | integer      | not null, onDelete    |
 | userId    | integer      | not null              |
 | createdAt | timestampz   | not null              |
 | updatedAt | timestampz   | not null              |
@@ -44,7 +44,7 @@
 | column    | data type  | details               |
 |-----------|------------|-----------------------|
 | id        | integer    | not null, primary key |
-| articleId | integer    | not null              |
+| articleId | integer    | not null, onDelete    |
 | userId    | integer    | not null              |
 | createdAt | timestampz | not null              |
 | updatedAt | timestampz | not null              |
