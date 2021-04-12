@@ -6,12 +6,12 @@
 ### /users/login
   - Login page: This page displays a login form.
     - GET/login
-    - POST/Login
+    - POST/login
 
 ### /users/logout
   - Login page: This page displays a login form.
     - GET/login
-    - POST/Login
+    - POST/login
 
 ### /users/demo
   - Sign up page: This page displays a signup form.
@@ -32,23 +32,26 @@
       - GET/articles/:id
     - If user is logged in and author of article, they can delete said article.
       - POST/articles/:id/delete
+    - In each article users can dynamically comment on an article. 
+      - POST/articles/:id/comments
+    - In each article users can dynamically like or unlike an article. 
+      - POST/articles/:id/stamps
 
-### /articles/:id/comments
-  - Each article has an update and delete button if it belongs to the currently logged in user. Logged in users can also comment or like articles on this page.
-    - GET/articles/:id (display article and associated comments. Comments populate WITH associated article.)
-    - POST/articles/:id/new-comment (display article and textbox to make comment)
-      - redirect (article/:id)
-    - DELETE/articles/:id/comments/:id (display comment to delete, confirm yes or no)
-      - redirect(/articles/:id)
+### /articles/create
+  - This will pull an individual user to:
+    - Display a form with title, content, and picture option to create a new article. 
+      - GET/articles/create
 
-### /pen-pals/:id
-  - Access an individual follower.
-    - GET/pen-pals/:id (profile of whichever user, including user profile.)
-    - GET/pen-pals/:id/followers (list all user's followers)
-    - POST/pen-pals/:id/new-story (creating a brand-new article.)
-      - redirect(/articles/:id)
-    - POST (follow button at users/:id)
-      - redirect(/pen-pal/:id/followers)
+### /profiles/:id
+  - This will pull an individual user to:
+    - This page displays the navigation bar operations, profile picture, bio, collection of user's articles, number of stamps and comments on each article, and footer. 
+      - GET/articles/:id
+    - Logged in User can dynamically follow or unfollow another user.
+      - POST/profiles/:id/followers
+    - Logged in User can view another User's followers.
+      - POST/profiles/:id/penpals
 
-### Stamps
+
+
+### Stamps, Comments, Follows
   - Handled in the API documentation. 
