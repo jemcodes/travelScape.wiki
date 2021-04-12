@@ -11,5 +11,5 @@
 
 ### Pen Pal
 - Logged in user can follow or unfollow on a profile page with visible confirmation without causing a refresh/redirect.
- * GET/api/articles/:id
- * POST/api/articles/:id/followers
+ * GET/api/profiles/:id
+ * POST/api/profiles/:id/followers
