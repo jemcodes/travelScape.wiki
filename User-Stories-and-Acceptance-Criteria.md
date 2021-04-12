@@ -52,56 +52,40 @@
 2. Viewing Articles
   * As a logged in user, I want to be able to view a selection of my most recent articles and its associated comments and likes. 
   
-    i. When I am on my **/user/:id** 
+    i. When I navigate to an individual article page:
 
-    1. I can view the content of any  article, as well as the associated comments and likes.  
+    1. I can view the content of any article, as well as the associated comments and likes.  
 
-        * So that I can read and interact with the thoughts and travel tips of anyone, and add my own thoughts and tips in the comments. 
-3. Updating User Articles.
-  * As a logged in user, I want to be able to edit my own articles by clicking an edit button associated with the article.
-
-    i. When viewing the article at **/articles/:id**.
-
-    1. I can click the edit button to make permanent changes to my article. 
-    
-        * So that I can fix any errors I make in my articles.
-4. Deleting Own Articles
+        * So that I can read and interact with the thoughts and travel tips of anyone, and add my own thoughts and tips in the comments.
+3. Deleting Own Articles
   * As a logged in user, I want to be able to delete my article by clicking a delete button.
 
-    i. When I am on the /articles/:id
+    i. When I am on the article I wrote:
 
-      1. I can click Delete to permanently delete an article I have posted. 
-      2. So that when I realize I should not have publicly said something, I can easily remove it.
+      1. I can click Delete to permanently delete an article I have posted. Or click cancel to navigate back home.
+      2. So that when I realize I should not have publicly said something and can easily remove it.
 
 ### Comments  
 1. Create Comments  
   * As a logged in user, I want to be able to post comments on articles only. 
 
-      i. When I am on the /articles/:id page.  
+      i. When I am viewing a single article.  
 
-      1. I can write and submit a comment on articles. 
+      1. I can write and submit a comment on the article. 
       * So that I can share my thoughts and travel tips with my friends. 
 2. Viewing comments
   * As a logged in user, I want to be able to view any comments and likes on an article.
 
-    i. When I am on any /articles/:id page
+    i. When I am viewing a single article.  
       
     1. I can view all associated comments and stamps.
     *  So That I can read other peoples thoughts and travel tips.
-3. Deleting Comments
-  * As a logged in user, I want to be able to delete my comment by clicking a delete-button. 
-
-    i. While on /articles/:id 
-
-    1. I can delete my comment I have posted.
-      * So that I can remove my comments associated with an article. 
-
 
 ### Stamps 
 1. Create Stamps
-  * As a logged in user, I want to be able to put stamps on articles.
+  * As a logged in user, I want to be able to put likes on articles.
 
-    i. When I am on the /articles/:id
+    i. When I am viewing a single article.  
 
     1. So I can put a stamp on an article. 
     * So that I can share appreciation for the travel tips of my friends.
@@ -109,15 +93,15 @@
 2. Viewing Stamps
   * As a logged in user, I want to view how many stamps an article has. 
 
-    i. While on any article of the site on the /articles/:id
+    i. When I am viewing a single article. 
 
-    1. I can view number of stamps that and article has gotten.  
+    1. I can view the number of stamps that an article has.  
     * So that I can see the appreciation from the Travelscape community.
 
 3. Deleting Stamps
   * As a logged in user, I want to be able to remove my stamp by unsticking my stamp icon associated with the article anywhere that article appears.
 
-    i. While on /articles/:id
+    i. When I am viewing a single article.  
 
-    1. I can unstick my stamp I have put.
-    * So that I can remove my stamp from the associated article. 
+    1. So I can un-stamp an article. 
+    * So that I can resend my previous stamp.
