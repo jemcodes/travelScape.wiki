@@ -1,23 +1,37 @@
-### /login
-  - Login page: This page displays a login form.
-    - GET/login
-    - POST/Login
-
 ### /signup
   - Sign up page: This page displays a signup form.
     - GET/signup
     - POST/signup
 
+### /users/login
+  - Login page: This page displays a login form.
+    - GET/login
+    - POST/Login
+
+### /users/logout
+  - Login page: This page displays a login form.
+    - GET/login
+    - POST/Login
+
+### /users/demo
+  - Sign up page: This page displays a signup form.
+    - GET/signup
+    - POST/signup
+
 ### /
-  - This page displays the most recent articles, as well as a navigation bar with login/signup or logout buttons. Logged in users can select specific articles to view.
-    - GET/(newsfeed of articles.)
+  - This page displays the signup, login, or demo options.
+    - GET/
+
+### /newsfeed
+  - This page displays all the most recent articles, navigation bar, and footer.
+    - GET/newsfeed
 
 ### /articles/:id
   - This will pull an individual article to:
-    - GET/articles/:id (specific article user's interested in)
-    - DELETE/articles/:id/delete (destroying an already existing article)
-    - PUT/articles/:id/update(updating an already existing article)
-      - reidrect articles/:id
+    - This page displays the navigation bar operations, specific article, author, stamps, comments and footer. 
+      - GET/articles/:id
+    - If user is logged in and author of article, they can delete said article.
+      - POST/articles/:id/delete
 
 ### /articles/:id/comments
   - Each article has an update and delete button if it belongs to the currently logged in user. Logged in users can also comment or like articles on this page.
