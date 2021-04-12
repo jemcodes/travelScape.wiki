@@ -52,7 +52,7 @@
 2. Viewing Articles
   * As a logged in user, I want to be able to view a selection of my most recent articles and its associated comments and likes. 
   
-    i. When I navigate to an individual article page:
+      i. When I navigate to an individual article page:
 
     1. I can view the content of any article, as well as the associated comments and likes.  
 
@@ -87,24 +87,21 @@
 
     i. When I am viewing a single article.  
 
-    1. So I can put a stamp on an article. 
-    * So that I can share appreciation for the travel tips of my friends.
+    1. So that I can share my appreciation for the travel tips of my friends.
 
 2. Viewing Stamps
   * As a logged in user, I want to view how many stamps an article has. 
 
     i. When I am viewing a single article. 
 
-    1. I can view the number of stamps that an article has.  
-    * So that I can see the appreciation from the Travelscape community.
+    1. So that I can see the appreciation from the TravelScape community.
 
 3. Deleting Stamps
   * As a logged in user, I want to be able to remove my stamp by unsticking my stamp icon associated with the article anywhere that article appears.
 
     i. When I am viewing a single article.  
 
-    1. So I can un-stamp an article. 
-    * So that I can resend my previous stamp.
+    1. So that I can resend my previous stamp. 
 
 ### Follows 
 1. Follow Users
