@@ -105,3 +105,18 @@
 
     1. So I can un-stamp an article. 
     * So that I can resend my previous stamp.
+
+### Follows 
+1. Follow Users
+  * As a logged in user, I want to be able to follow other users.
+
+    i. When I am viewing a User's profile.  
+
+    1. So I can follow their adventures. 
+
+2. Unfollow Users
+  * As a logged in user, I want to be able to unfollow other users.
+
+    i. When I am viewing a User's profile. 
+
+    1. So I no longer follow their adventures. 
