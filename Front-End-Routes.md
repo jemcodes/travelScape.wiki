@@ -51,7 +51,10 @@
     - Logged in User can view another User's followers.
       - POST/profiles/:id/penpals
 
-
+### /about-us
+  - This will pull an individual user to:
+    - Displays clone-mission statement information about individual developers with a photo, bio, and professional links. 
+      - GET/about-us
 
 ### Stamps, Comments, Follows
   - Handled in the API documentation. 
